@@ -1,0 +1,5 @@
+{
+  "name": "OfficeSupply Flow",
+  "description": "Efficient office supply and snack management system. Employees request items, and admins consolidate monthly orders with AI-powered summarization.",
+  "requestFramePermissions": []
+}

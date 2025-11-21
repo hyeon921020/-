@@ -1,0 +1,15 @@
+{
+  "name": "OfficeSupply Flow",
+  "short_name": "SupplyFlow",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
